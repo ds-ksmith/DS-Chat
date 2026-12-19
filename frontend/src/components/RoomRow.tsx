@@ -16,7 +16,11 @@ export function RoomRow({ room, colorIndex, active }: RoomRowProps) {
   const partner = room.dm_partner
 
   return (
-    <Link to={`/rooms/${room.id}`} className={`room-row${active ? ' room-row-active' : ''}`}>
+    <Link
+      to={`/rooms/${room.id}`}
+      className={`room-row${active ? ' room-row-active' : ''}`}
+      aria-current={active ? 'page' : undefined}
+    >
       {partner ? (
         <UserAvatar
           username={partner.username}

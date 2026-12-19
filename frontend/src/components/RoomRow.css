@@ -14,10 +14,20 @@
   background: color-mix(in srgb, var(--ds-text) 5%, transparent);
 }
 
+/* Tinted with the theme's accent rather than plain --ds-surface-2, which in
+   some palettes (light especially) is barely distinguishable from the
+   sidebar's --ds-void-2 background. The inset shadow widens the 2px accent
+   border to a 4px bar without shifting the row's contents. Derived from
+   theme variables only, so presets and custom themes all follow along. */
 .room-row-active,
 .room-row-active:hover {
-  background: var(--ds-surface-2);
+  background: color-mix(in srgb, var(--ds-accent) 18%, var(--ds-surface-2));
   border-left-color: var(--ds-accent);
+  box-shadow: inset 2px 0 0 var(--ds-accent);
+}
+
+.room-row-active .room-row-name {
+  font-weight: 700;
 }
 
 .room-row-body {
