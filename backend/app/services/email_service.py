@@ -135,8 +135,9 @@ def _render_html(
             font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;">
             <tr>
               <td>
-                <div style="font-size:13px;font-weight:800;letter-spacing:0.06em;
-                  text-transform:uppercase;color:{palette["accent"]};margin:0 0 20px;">DS Chat</div>
+                <div style="font-size:15px;font-weight:800;margin:0 0 20px;"><span
+                  style="color:#4169F5;">Dark</span><span style="color:#A34AD9;">Singularity</span>
+                  <span style="color:#4169F5;">Chat</span></div>
                 <h1 style="margin:0 0 16px;font-size:20px;font-weight:800;
                   color:{palette["text"]};">{html.escape(subject)}</h1>
                 {paragraphs_html}
@@ -245,8 +246,8 @@ async def send_test_email(db: AsyncSession, to_address: str, theme_user: User | 
     cfg = await get_smtp_settings(db)
     if cfg is None:
         raise SmtpNotConfiguredError()
-    subject = "DS Chat test email"
-    paragraphs = ["This is a test email from DS Chat to confirm your SMTP settings are working."]
+    subject = "DarkSingularity Chat test email"
+    paragraphs = ["This is a test email from DarkSingularity Chat to confirm your SMTP settings are working."]
     palette = await _resolve_palette(db, theme_user)
     html_body = _render_html(palette, subject, paragraphs, None, None)
     text_body = _render_text(paragraphs, None, None)

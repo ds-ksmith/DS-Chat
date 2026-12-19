@@ -35,9 +35,9 @@ async def _send_invite_email(db: AsyncSession, inviter_username: str, base_url: 
     await send_email(
         db,
         email,
-        "You're invited to join DS Chat",
+        "You're invited to join DarkSingularity Chat",
         [
-            f"You've been invited to join DS Chat by {inviter_username}.",
+            f"You've been invited to join DarkSingularity Chat by {inviter_username}.",
             "This link expires in 7 days.",
         ],
         cta_label="Set up your account",

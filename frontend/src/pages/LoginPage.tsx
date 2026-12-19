@@ -2,7 +2,7 @@ import { useState, type FormEvent } from 'react'
 import { Link, Navigate, useNavigate } from 'react-router-dom'
 import { useAuth } from '../context/AuthContext'
 import { ApiError } from '../api/client'
-import logo from '../assets/logo.svg'
+import logoChat from '../assets/logo-chat.svg'
 import './LoginPage.css'
 
 export function LoginPage() {
@@ -33,8 +33,7 @@ export function LoginPage() {
     <div className="login-screen">
       <div className="login-card">
         <div className="login-brand">
-          <img src={logo} alt="" />
-          <span>DS Chat</span>
+          <img src={logoChat} alt="DarkSingularity Chat" />
         </div>
         <p className="login-copy">This is an invite-only site. Ask an admin for an account.</p>
         <form className="login-form" onSubmit={handleSubmit}>

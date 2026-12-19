@@ -1,4 +1,4 @@
-import logo from '../assets/logo.svg'
+import logoChat from '../assets/logo-chat.svg'
 import './Modal.css'
 import './AboutModal.css'
 
@@ -27,11 +27,8 @@ export function AboutModal({ onClose }: AboutModalProps) {
         </div>
 
         <div className="about-modal-brand">
-          <img src={logo} alt="" className="about-modal-logo" />
-          <div>
-            <div className="about-modal-name">DS Chat</div>
-            <div className="about-modal-version">Version {__APP_VERSION__}</div>
-          </div>
+          <img src={logoChat} alt="DarkSingularity Chat" className="about-modal-logo" />
+          <div className="about-modal-version">Version {__APP_VERSION__}</div>
         </div>
 
         <p className="about-modal-line">

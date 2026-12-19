@@ -46,7 +46,7 @@ export function UpdateBanner() {
 
   return (
     <div className="update-banner" role="status">
-      <span>A new version of DS Chat is available.</span>
+      <span>A new version of DarkSingularity Chat is available.</span>
       <div className="update-banner-actions">
         <button type="button" className="btn-primary" onClick={() => updateServiceWorker(true)}>
           Reload

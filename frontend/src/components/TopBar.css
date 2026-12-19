@@ -16,21 +16,17 @@
   min-width: 0;
 }
 
+/* The full DarkSingularity Chat lockup (symbol, wordmark, CHAT badge),
+   the same treatment lan.darksingularity.org uses in its header. Shrinks
+   with the brand area on a narrow screen rather than pushing the user
+   menu off the edge. */
 .top-bar-logo {
-  width: 28px;
-  height: 28px;
-  border-radius: 6px;
-  object-fit: cover;
-  flex: none;
-}
-
-.top-bar-title {
-  font-family: var(--display);
-  font-weight: 700;
-  font-size: 1.02rem;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+  display: block;
+  height: 30px;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+  object-position: left center;
 }
 
 .top-bar-user {

@@ -2,7 +2,7 @@ import { useState, type FormEvent } from 'react'
 import { Link, Navigate } from 'react-router-dom'
 import { requestPasswordReset } from '../api/auth'
 import { useAuth } from '../context/AuthContext'
-import logo from '../assets/logo.svg'
+import logoChat from '../assets/logo-chat.svg'
 import './LoginPage.css'
 
 export function ForgotPasswordPage() {
@@ -31,8 +31,7 @@ export function ForgotPasswordPage() {
     <div className="login-screen">
       <div className="login-card">
         <div className="login-brand">
-          <img src={logo} alt="" />
-          <span>DS Chat</span>
+          <img src={logoChat} alt="DarkSingularity Chat" />
         </div>
 
         {sent ? (

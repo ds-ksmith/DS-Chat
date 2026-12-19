@@ -3,7 +3,7 @@ import { Navigate, useNavigate, useSearchParams } from 'react-router-dom'
 import { ApiError } from '../api/client'
 import { completeSignup, validateSignupToken } from '../api/signup'
 import { useAuth } from '../context/AuthContext'
-import logo from '../assets/logo.svg'
+import logoChat from '../assets/logo-chat.svg'
 import './LoginPage.css'
 
 export function SignupPage() {
@@ -61,8 +61,7 @@ export function SignupPage() {
     <div className="login-screen">
       <div className="login-card">
         <div className="login-brand">
-          <img src={logo} alt="" />
-          <span>DS Chat</span>
+          <img src={logoChat} alt="DarkSingularity Chat" />
         </div>
 
         {checking && <p className="login-copy">Checking your invite…</p>}

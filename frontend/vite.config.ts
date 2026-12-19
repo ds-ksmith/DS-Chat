@@ -38,7 +38,7 @@ export default defineConfig({
       // version" banner instead of silently running old code indefinitely.
       registerType: 'prompt',
       manifest: {
-        name: 'DS Chat',
+        name: 'DarkSingularity Chat',
         short_name: 'DS Chat',
         start_url: '/',
         display: 'standalone',

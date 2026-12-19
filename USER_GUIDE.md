@@ -1,4 +1,4 @@
-# DS Chat — User Guide
+# DarkSingularity Chat — User Guide
 
 A quick reference for everyday use: sending messages, organizing rooms,
 attachments, notifications, and personalizing your account.
@@ -23,7 +23,7 @@ attachments, notifications, and personalizing your account.
 
 ## Getting started
 
-DS Chat is invite-only — there's no public sign-up page. You'll either be
+DarkSingularity Chat is invite-only — there's no public sign-up page. You'll either be
 given an account directly, or you'll receive an email invite with a
 link. Opening that link lets you pick a username and password; once
 you submit it, you're signed in automatically.
@@ -223,7 +223,7 @@ Room admins and owners see additional management options here, including
 
 ## Integrations
 
-DS Chat can exchange messages with other tools, three ways. The first two
+DarkSingularity Chat can exchange messages with other tools, three ways. The first two
 are set up by a room's admins or owners; the third by a site admin.
 
 | You want to… | Use |
@@ -265,7 +265,7 @@ it in the same panel and create a new one.
 
 ### Outgoing event subscriptions
 
-An outgoing subscription sends DS Chat's events to a URL you control.
+An outgoing subscription sends DarkSingularity Chat's events to a URL you control.
 
 1. In the same **Integrations** panel, under **Outgoing event
    subscriptions**, enter the URL and tick the events you want:
@@ -282,7 +282,7 @@ Each event arrives as a `POST` with a JSON body:
 }
 ```
 
-To let you confirm a request really came from DS Chat, each one carries an
+To let you confirm a request really came from DarkSingularity Chat, each one carries an
 `X-DS-Chat-Signature: sha256=<hex>` header: the HMAC-SHA256 of the raw
 request body, keyed with your signing secret. For example, in Python:
 
@@ -353,6 +353,6 @@ automation polite.
 If your connection drops, a banner lets you know you're offline and
 working from cached data — sending is disabled until you're back online.
 
-When a new version of DS Chat has been deployed, a banner offers a
+When a new version of DarkSingularity Chat has been deployed, a banner offers a
 **Reload** button to pick it up immediately, instead of waiting for your
 next natural page refresh.

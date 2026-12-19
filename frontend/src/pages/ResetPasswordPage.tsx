@@ -3,7 +3,7 @@ import { Link, Navigate, useNavigate, useSearchParams } from 'react-router-dom'
 import { completePasswordReset, validateResetToken } from '../api/auth'
 import { ApiError } from '../api/client'
 import { useAuth } from '../context/AuthContext'
-import logo from '../assets/logo.svg'
+import logoChat from '../assets/logo-chat.svg'
 import './LoginPage.css'
 
 export function ResetPasswordPage() {
@@ -58,8 +58,7 @@ export function ResetPasswordPage() {
     <div className="login-screen">
       <div className="login-card">
         <div className="login-brand">
-          <img src={logo} alt="" />
-          <span>DS Chat</span>
+          <img src={logoChat} alt="DarkSingularity Chat" />
         </div>
 
         {checking && <p className="login-copy">Checking your reset link…</p>}

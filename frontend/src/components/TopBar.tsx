@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
-import logo from '../assets/logo.svg'
+import logoChat from '../assets/logo-chat.svg'
 import { updateAppearOffline } from '../api/auth'
 import { ApiError } from '../api/client'
 import { getUserAvatarUrl } from '../api/users'
@@ -91,8 +91,7 @@ export function TopBar() {
   return (
     <header className="top-bar">
       <div className="top-bar-brand">
-        <img src={logo} alt="" className="top-bar-logo" />
-        <span className="top-bar-title">DS Chat</span>
+        <img src={logoChat} alt="DarkSingularity Chat" className="top-bar-logo" />
       </div>
 
       <div className="top-bar-user">

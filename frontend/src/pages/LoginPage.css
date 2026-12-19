@@ -34,16 +34,10 @@
 }
 
 .login-brand img {
-  width: 40px;
-  height: 40px;
-  border-radius: 8px;
-  object-fit: cover;
-}
-
-.login-brand span {
-  font-family: var(--display);
-  font-weight: 700;
-  font-size: 1.45rem;
+  display: block;
+  width: 280px;
+  max-width: 100%;
+  height: auto;
 }
 
 .login-copy {

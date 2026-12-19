@@ -45,7 +45,7 @@ async def request_password_reset(db: AsyncSession, email: str, base_url: str) ->
     await send_email(
         db,
         email,
-        "Reset your DS Chat password",
+        "Reset your DarkSingularity Chat password",
         [
             "Someone requested a password reset for this account.",
             "This link expires in 15 minutes. If you didn't request this, you can ignore this email.",

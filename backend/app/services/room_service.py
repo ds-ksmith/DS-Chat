@@ -322,8 +322,8 @@ async def add_member(
         db,
         target.email,
         f"You've been added to #{room.name}",
-        [f"You've been added to the #{room.name} room on DS Chat."],
-        cta_label="Open DS Chat",
+        [f"You've been added to the #{room.name} room on DarkSingularity Chat."],
+        cta_label="Open DarkSingularity Chat",
         cta_url=base_url.rstrip("/"),
         theme_user=target,
     )

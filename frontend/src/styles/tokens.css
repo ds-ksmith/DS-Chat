@@ -28,8 +28,9 @@
   --ds-online: #22c55e;
 
   /* DarkSingularity typefaces (see fonts.css), each followed by a system
-     fallback for characters outside their Latin-only coverage. --display
-     is for the "DS Chat" brand name beside the logo. */
+     fallback for characters outside their Latin-only coverage. The
+     DarkSingularity Chat name itself is artwork (assets/logo-chat.svg),
+     not text, so --display is available but not currently used. */
   --sans: "DS Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
   --mono: "DS Mono", "SFMono-Regular", Consolas, "Liberation Mono", monospace;
   --display: "DS Display", var(--sans);
