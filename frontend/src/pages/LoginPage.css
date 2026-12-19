@@ -41,7 +41,8 @@
 }
 
 .login-brand span {
-  font-weight: 800;
+  font-family: var(--display);
+  font-weight: 700;
   font-size: 1.45rem;
 }
 

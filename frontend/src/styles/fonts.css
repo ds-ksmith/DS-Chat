@@ -1,0 +1,21 @@
+/* DarkSingularity brand typefaces (Style-Guide v0.2, fonts/), self-hosted --
+   no font CDN. Only the weights this app actually renders are declared;
+   600/800 in component CSS fall back to the nearest face (700). The
+   families cover Latin only, so tokens.css keeps a system fallback after
+   each one for other scripts and symbols. */
+
+@font-face { font-family: "DS Sans"; src: url("../assets/fonts/DSSans-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "DS Sans"; src: url("../assets/fonts/DSSans-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "DS Sans"; src: url("../assets/fonts/DSSans-Medium.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: "DS Sans"; src: url("../assets/fonts/DSSans-MediumItalic.woff2") format("woff2"); font-weight: 500; font-style: italic; font-display: swap; }
+@font-face { font-family: "DS Sans"; src: url("../assets/fonts/DSSans-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "DS Sans"; src: url("../assets/fonts/DSSans-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
+
+@font-face { font-family: "DS Mono"; src: url("../assets/fonts/DSMono-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "DS Mono"; src: url("../assets/fonts/DSMono-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "DS Mono"; src: url("../assets/fonts/DSMono-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "DS Mono"; src: url("../assets/fonts/DSMono-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
+
+@font-face { font-family: "DS Display"; src: url("../assets/fonts/DSDisplay-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "DS Display"; src: url("../assets/fonts/DSDisplay-Medium.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: "DS Display"; src: url("../assets/fonts/DSDisplay-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }

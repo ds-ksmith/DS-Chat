@@ -28,7 +28,7 @@ export default defineConfig({
         // Workbox's default globPatterns exclude the manifest's own output
         // dir, which is fine, but be explicit about what the app shell
         // precache should contain.
-        globPatterns: ['**/*.{js,css,html,ico,png,svg,webmanifest}'],
+        globPatterns: ['**/*.{js,css,html,ico,png,svg,webmanifest,woff2}'],
       },
       // 'autoUpdate' silently activates a new service worker (and its
       // stale-relative-to-the-new-JS already-loaded page) with nothing

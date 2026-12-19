@@ -25,6 +25,7 @@
 }
 
 .top-bar-title {
+  font-family: var(--display);
   font-weight: 700;
   font-size: 1.02rem;
   white-space: nowrap;

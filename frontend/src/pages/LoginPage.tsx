@@ -2,7 +2,7 @@ import { useState, type FormEvent } from 'react'
 import { Link, Navigate, useNavigate } from 'react-router-dom'
 import { useAuth } from '../context/AuthContext'
 import { ApiError } from '../api/client'
-import logo from '../assets/logo.png'
+import logo from '../assets/logo.svg'
 import './LoginPage.css'
 
 export function LoginPage() {

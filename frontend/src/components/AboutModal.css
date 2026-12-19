@@ -12,6 +12,7 @@
 }
 
 .about-modal-name {
+  font-family: var(--display);
   font-weight: 700;
   font-size: 1.05rem;
 }
